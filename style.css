@@ -1,0 +1,683 @@
+.stApp {
+    background: radial-gradient(
+        ellipse at top,
+        #234838 0%,
+        #10251F 50%,
+        #101D2B 100%
+    );
+    color: #F6EDD9;
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    font-family: Georgia, serif;
+    color: #D7B778;
+    text-align: center;
+}
+
+.stApp p {
+    color: #F6EDD9;
+    text-align: center;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.st-key-wish_tree h1,
+.st-key-wish_tree h2,
+.st-key-wish_tree h3,
+.st-key-wish_tree p {
+    text-align: center;
+    color: #D7B778;
+}
+/* Christmas tree */
+.st-key-wish_tree {
+    position: relative;
+    isolation: isolate;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 18px 12px 48px;
+}
+
+/* Tree branches */
+.st-key-wish_tree::before {
+    content: "";
+    position: absolute;
+    inset: 34px 0 28px;
+
+    background:
+        radial-gradient(
+            circle, #F6D995 1px,
+            transparent 2px
+        ) 0 0 / 53px 47px,
+        linear-gradient(
+            135deg,
+            #397259,
+            #235642 50%,
+            #123F30
+        );
+
+    clip-path: polygon(
+        50% 0%,
+        69% 29%, 63% 28%,
+        82% 55%, 74% 53%,
+        92% 78%, 83% 75%,
+        100% 100%,
+        0% 100%,
+        17% 75%, 8% 78%,
+        26% 53%, 18% 55%,
+        37% 28%, 31% 29%
+    );
+
+    z-index: -1;
+}
+
+/* Tree trunk */
+.st-key-wish_tree::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 42px;
+    height: 28px;
+    background: linear-gradient(
+        90deg, #694A32, #99734D, #694A32
+    );
+    border-radius: 0 0 4px 4px;
+    z-index: -1;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"] {
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+}
+
+.st-key-wish_tree [data-testid="stColumn"] {
+    min-width: 0 !important;
+}
+
+/* Ornament colours */
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+1) {
+    --ornament: #D7B778;
+    --ink: #10251F;
+}
+
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+2) {
+    --ornament: #A83B47;
+    --ink: #FFFFFF;
+}
+
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+3) {
+    --ornament: #355A85;
+    --ink: #FFFFFF;
+}
+
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+4) {
+    --ornament: #F6EDD9;
+    --ink: #10251F;
+}
+
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+5) {
+    --ornament: #A76D86;
+    --ink: #FFFFFF;
+}
+
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+6) {
+    --ornament: #B87646;
+    --ink: #FFFFFF;
+}
+
+.st-key-wish_tree [data-testid="stColumn"]:nth-child(7n+7) {
+    --ornament: #528C78;
+    --ink: #FFFFFF;
+}
+
+/* Christmas ornaments */
+.st-key-wish_tree .stButton {
+    display: flex;
+    justify-content: center;
+}
+
+.st-key-wish_tree .stButton button {
+    position: relative;
+
+    background:
+        radial-gradient(
+            circle at 28% 22%,
+            #FFFFFFA0,
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 35% 30%,
+            var(--ornament, #D7B778) 25%,
+            #00000055 100%
+        ),
+        var(--ornament, #D7B778) !important;
+
+    border: 1px solid #EADAB780;
+    border-radius: 50%;
+
+    width: clamp(30px, 7vw, 48px);
+    height: clamp(30px, 7vw, 48px);
+    min-height: 0;
+    min-width: 0;
+    padding: 0;
+
+    box-shadow: 0 4px 10px #0006;
+
+    transition:
+        transform 0.2s,
+        box-shadow 0.2s;
+}
+
+/* Gold ornament caps */
+.st-key-wish_tree .stButton button::before {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 5px;
+    background: #D7B778;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px 2px 0 0;
+}
+
+/* Ornament numbers */
+.st-key-wish_tree .stButton button p {
+    color: var(--ink, #10251F) !important;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* Hover effect */
+.st-key-wish_tree .stButton button:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 20px #D7B77899;
+}
+
+/* Keyboard accessibility */
+.st-key-wish_tree .stButton button:focus-visible {
+    outline: 3px solid #F6EDD9;
+    outline-offset: 3px;
+}
+.stApp .stDownloadButton {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100%;
+    margin: 24px auto;
+}
+
+.stApp .stDownloadButton button {
+    background: linear-gradient(
+        135deg, #F6DFA8, #D7B778
+    ) !important;
+    border: 1px solid #D7B778 !important;
+    border-radius: 8px;
+    padding: 12px 24px;
+    width: fit-content !important;
+}
+
+.stApp .stDownloadButton button p {
+    color: #10251F !important;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.stApp .stDownloadButton button:hover {
+    background: #F6EDD9 !important;
+}
+.st-key-wish_tree .stButton button p {
+    color: transparent !important;
+}
+/* Larger Christmas star */
+.st-key-wish_tree .stMarkdown h1,
+.st-key-wish_tree .stMarkdown h2,
+.st-key-wish_tree .stMarkdown h3,
+.st-key-wish_tree .stMarkdown p,
+.st-key-wish_tree .stMarkdownContainer > div {
+    font-size: 64px !important;
+    color: #EDCF91 !important;
+    text-align: center !important;
+    line-height: 1.1;
+    text-shadow: 0 0 18px #D7B77866;
+}
+
+/* Alternate ornament colours */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+1) {
+    --ornament: #355A85;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+2) {
+    --ornament: #D7B778;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+3) {
+    --ornament: #A76D86;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+4) {
+    --ornament: #528C78;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+5) {
+    --ornament: #A83B47;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+6) {
+    --ornament: #F6EDD9;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:nth-child(
+    2n of [data-testid="stHorizontalBlock"]
+) [data-testid="stColumn"]:nth-child(7n+7) {
+    --ornament: #B87646;
+}
+
+/* Falling snow */
+.stApp::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(
+            2px 2px at 30px 40px,
+            #FFFFFFBB 50%, transparent
+        ),
+        radial-gradient(
+            3px 3px at 110px 150px,
+            #FFFFFF88 50%, transparent
+        ),
+        radial-gradient(
+            2px 2px at 180px 80px,
+            #FFFFFFAA 50%, transparent
+        );
+
+    background-size:
+        220px 240px,
+        330px 360px,
+        410px 440px;
+
+    animation: snowfall 24s linear infinite;
+    opacity: 0.55;
+    z-index: 1;
+}
+
+@keyframes snowfall {
+    from {
+        background-position: 0 0, 0 0, 0 0;
+    }
+    to {
+        background-position:
+            0 240px,
+            0 360px,
+            0 440px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .stApp::after {
+        animation: none;
+    }
+}
+/* Elegant instructions */
+.stApp .tree-instructions {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-style: italic;
+    color: #F6EDD9;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Warm Christmas lights */
+.st-key-wish_tree::before {
+    background:
+        radial-gradient(
+            circle,
+            #FFF4C4 0px,
+            #FFD477 2px,
+            #FFD47755 4px,
+            transparent 9px
+        ) 13px 10px / 89px 73px,
+
+        radial-gradient(
+            circle,
+            #FFFFFF 0px,
+            #F6D995 2px,
+            #F6D99555 4px,
+            transparent 8px
+        ) 39px 24px / 113px 97px,
+
+        linear-gradient(
+            135deg,
+            #397259,
+            #235642 50%,
+            #123F30
+        );
+}
+/* Final tree spacing */
+.st-key-wish_tree {
+    padding-bottom: 65px;
+}
+
+/* Christmas light garlands */
+.st-key-wish_tree::before {
+    inset: 34px 0 42px;
+
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 460'%3E%3Cg fill='none'%3E%3Cpath d='M280 105 Q350 155 425 130 M190 220 Q350 295 520 235 M85 345 Q350 445 625 365' stroke='%23152F25' stroke-width='2'/%3E%3Cpath d='M280 105 Q350 155 425 130 M190 220 Q350 295 520 235 M85 345 Q350 445 625 365' stroke='%23FFD477' stroke-opacity='.18' stroke-width='16' stroke-linecap='round' stroke-dasharray='.1 22'/%3E%3Cpath d='M280 105 Q350 155 425 130 M190 220 Q350 295 520 235 M85 345 Q350 445 625 365' stroke='%23FFF0B7' stroke-width='5' stroke-linecap='round' stroke-dasharray='.1 22'/%3E%3C/g%3E%3C/svg%3E"),
+        linear-gradient(
+            135deg,
+            #397259,
+            #235642 50%,
+            #123F30
+        );
+
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+/* Tree trunk and Christmas presents */
+.st-key-wish_tree::after {
+    width: min(340px, 100%);
+    height: 65px;
+    bottom: 0;
+
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 65'%3E%3Crect x='150' y='0' width='40' height='55' rx='3' fill='%23815B3C'/%3E%3Crect x='35' y='26' width='65' height='38' rx='3' fill='%23A83B47'/%3E%3Cpath d='M67 26V64 M35 35H100 M67 26 Q35 5 49 17 Q56 26 67 26 Q99 5 85 17 Q78 26 67 26' fill='none' stroke='%23D7B778' stroke-width='4'/%3E%3Crect x='105' y='12' width='48' height='52' rx='3' fill='%23D7B778'/%3E%3Cpath d='M129 12V64 M105 23H153 M129 12 Q105 -5 112 4 Q119 12 129 12 Q153 -5 146 4 Q139 12 129 12' fill='none' stroke='%23F6EDD9' stroke-width='4'/%3E%3Crect x='190' y='20' width='64' height='44' rx='3' fill='%23528C78'/%3E%3Cpath d='M222 20V64 M190 30H254 M222 20 Q192 0 207 10 Q215 20 222 20 Q252 0 237 10 Q229 20 222 20' fill='none' stroke='%23D7B778' stroke-width='4'/%3E%3Crect x='258' y='35' width='48' height='29' rx='3' fill='%23F6EDD9'/%3E%3Cpath d='M282 35V64 M258 43H306 M282 35 Q259 17 268 26 Q275 35 282 35 Q305 17 296 26 Q289 35 282 35' fill='none' stroke='%23A83B47' stroke-width='3'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+/* Final tree proportions */
+.st-key-wish_tree {
+    --gift-height: clamp(65px, 15vw, 110px);
+
+    max-width: 720px;
+    padding-inline: clamp(8px, 3vw, 24px);
+    padding-bottom: calc(var(--gift-height) + 15px);
+}
+
+/* Space between branches and presents */
+.st-key-wish_tree::before {
+    bottom: calc(var(--gift-height) - 8px);
+}
+
+/* Center ornaments */
+.st-key-wish_tree [data-testid="stHorizontalBlock"] {
+    transform: translateX(3%);
+}
+
+/* Larger star */
+.st-key-wish_tree .stMarkdown h1,
+.st-key-wish_tree .stMarkdown h2,
+.st-key-wish_tree .stMarkdown h3,
+.st-key-wish_tree .stMarkdown p {
+    font-size: 80px !important;
+}
+
+/* Gift composition */
+.st-key-wish_tree::after {
+    width: min(86%, 560px);
+    height: var(--gift-height);
+    bottom: 0;
+
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 110'%3E%3Crect x='255' y='0' width='50' height='101' rx='3' fill='%239B7653'/%3E%3Crect x='15' y='49' width='112' height='60' rx='3' fill='%23A83B47'/%3E%3Cpath d='M71 49V109 M15 60H127 M71 49 Q15 10 32 31 Q47 49 71 49 Q127 10 110 31 Q95 49 71 49' fill='none' stroke='%23D7B778' stroke-width='5'/%3E%3Crect x='135' y='26' width='91' height='83' rx='3' fill='%23D7B778'/%3E%3Cpath d='M180 26V109 M135 39H226 M180 26 Q135 -7 148 10 Q160 26 180 26 Q225 -7 212 10 Q200 26 180 26' fill='none' stroke='%23F6EDD9' stroke-width='5'/%3E%3Crect x='334' y='39' width='115' height='70' rx='3' fill='%23528C78'/%3E%3Cpath d='M391 39V109 M334 52H449 M391 39 Q334 1 350 20 Q365 39 391 39 Q449 1 432 20 Q417 39 391 39' fill='none' stroke='%23D7B778' stroke-width='5'/%3E%3Crect x='457' y='68' width='87' height='41' rx='3' fill='%23F6EDD9'/%3E%3Cpath d='M500 68V109 M457 79H544 M500 68 Q457 35 471 50 Q483 68 500 68 Q544 35 529 50 Q517 68 500 68' fill='none' stroke='%23A83B47' stroke-width='5'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+}
+/* Christmas colour palette */
+.st-key-wish_tree {
+    --g: #D7B778;
+    --r: #A83B47;
+    --b: #355A85;
+    --i: #F6EDD9;
+    --p: #A76D86;
+    --c: #B87646;
+    --v: #528C78;
+}
+
+/* Row 1 */
+.st-key-wish_tree [data-testid="stHorizontalBlock"] {
+    --c1: var(--g);
+    --c2: var(--r);
+}
+
+/* Row 2 */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:has(
+    > :nth-child(3 of :has(button))
+) {
+    --c1: var(--b);
+    --c2: var(--p);
+    --c3: var(--g);
+}
+
+/* Row 3 */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:has(
+    > :nth-child(4 of :has(button))
+) {
+    --c1: var(--r);
+    --c2: var(--i);
+    --c3: var(--v);
+    --c4: var(--b);
+}
+
+/* Row 4 */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:has(
+    > :nth-child(5 of :has(button))
+) {
+    --c1: var(--c);
+    --c2: var(--g);
+    --c3: var(--p);
+    --c4: var(--r);
+    --c5: var(--i);
+}
+
+/* Row 5 */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:has(
+    > :nth-child(6 of :has(button))
+) {
+    --c1: var(--b);
+    --c2: var(--v);
+    --c3: var(--r);
+    --c4: var(--i);
+    --c5: var(--g);
+    --c6: var(--c);
+}
+
+/* Row 6 */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]:has(
+    > :nth-child(7 of :has(button))
+) {
+    --c1: var(--r);
+    --c2: var(--p);
+    --c3: var(--g);
+    --c4: var(--b);
+    --c5: var(--c);
+    --c6: var(--i);
+    --c7: var(--v);
+}
+
+/* Apply individual ornament colours */
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(1 of :has(button)) {
+    --ornament: var(--c1) !important;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(2 of :has(button)) {
+    --ornament: var(--c2) !important;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(3 of :has(button)) {
+    --ornament: var(--c3) !important;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(4 of :has(button)) {
+    --ornament: var(--c4) !important;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(5 of :has(button)) {
+    --ornament: var(--c5) !important;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(6 of :has(button)) {
+    --ornament: var(--c6) !important;
+}
+
+.st-key-wish_tree [data-testid="stHorizontalBlock"]
+> :nth-child(7 of :has(button)) {
+    --ornament: var(--c7) !important;
+}
+/* Taller and slimmer Christmas tree */
+.st-key-wish_tree {
+    max-width: 610px !important;
+}
+
+/* More vertical spacing */
+.st-key-wish_tree [data-testid="stHorizontalBlock"] {
+    margin-bottom: 12px;
+}
+
+/* Large golden star */
+.st-key-wish_tree .stMarkdown h1,
+.st-key-wish_tree .stMarkdown h2,
+.st-key-wish_tree .stMarkdown h3,
+.st-key-wish_tree .stMarkdown p {
+    font-size: 104px !important;
+    line-height: 1.05 !important;
+    color: #EDCF91 !important;
+}
+
+/* Preserve gift proportions */
+.st-key-wish_tree::after {
+    width: min(96%, 560px);
+}
+
+/* Final tree alignment */
+.st-key-wish_tree {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 610px;
+    margin-inline: auto;
+}
+
+/* Center the complete tree silhouette */
+.st-key-wish_tree::before {
+    left: 50%;
+    right: auto;
+    width: calc(100% - 16px);
+    transform: translateX(-50%);
+
+    clip-path: polygon(
+        50% 0%,
+        69% 29%, 63% 28%,
+        82% 55%, 74% 53%,
+        92% 78%, 83% 75%,
+        100% 100%,
+        0% 100%,
+        17% 75%, 8% 78%,
+        26% 53%, 18% 55%,
+        37% 28%, 31% 29%
+    );
+}
+/* Perfectly centered star */
+.st-key-wish_tree .tree-star {
+    display: block;
+    width: 100%;
+    text-align: center;
+    font-size: 104px !important;
+    line-height: 1.05;
+    color: #EDCF91 !important;
+    text-shadow: 0 0 18px #D7B77866;
+    margin: 0 auto;
+}
+/* Center download button */
+.stApp [data-testid="stElementContainer"]:has(.stDownloadButton) {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+.stApp .stDownloadButton {
+    width: fit-content !important;
+    margin: 24px auto !important;
+}
+
+.stApp .stDownloadButton button {
+    display: block !important;
+    margin: 0 auto !important;
+    min-width: 220px;
+}
+/* Space above wish card */
+.stApp [data-testid="stImage"] {
+    margin-top: 40px;
+}
+/* Prevent clipping of tree branches */
+.st-key-wish_tree {
+    overflow: visible !important;
+}
+
+.stApp [data-testid="stVerticalBlock"]:has(.st-key-wish_tree),
+.stApp [data-testid="stVerticalBlockBorderWrapper"]:has(.st-key-wish_tree) {
+    overflow: visible !important;
+}
+
+/* Keep the tree silhouette inside its container */
+.st-key-wish_tree::before {
+    left: 8px;
+    right: 8px;
+    width: auto;
+    transform: none;
+}
+/* Complete tree silhouette without clipping */
+.st-key-wish_tree::before {
+    left: 0;
+    right: 0;
+    width: auto;
+    transform: none;
+
+    clip-path: none !important;
+
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 460' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='tree' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23397259'/%3E%3Cstop offset='0.5' stop-color='%23235642'/%3E%3Cstop offset='1' stop-color='%23123F30'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M350 0 L483 133 L441 128 L574 253 L518 244 L644 359 L581 345 L690 460 L10 460 L119 345 L56 359 L182 244 L126 253 L259 128 L217 133 Z' fill='url(%23tree)'/%3E%3Cg fill='none'%3E%3Cpath d='M280 105 Q350 155 425 130 M190 220 Q350 295 520 235 M125 345 Q350 445 580 365' stroke='%23152F25' stroke-width='2'/%3E%3Cpath d='M280 105 Q350 155 425 130 M190 220 Q350 295 520 235 M125 345 Q350 445 580 365' stroke='%23FFD477' stroke-opacity='.18' stroke-width='16' stroke-linecap='round' stroke-dasharray='.1 22'/%3E%3Cpath d='M280 105 Q350 155 425 130 M190 220 Q350 295 520 235 M125 345 Q350 445 580 365' stroke='%23FFF0B7' stroke-width='5' stroke-linecap='round' stroke-dasharray='.1 22'/%3E%3C/g%3E%3C/svg%3E")
+    center / 100% 100% no-repeat !important;
+}
+/* Remove excessive Streamlit top spacing */
+.stApp [data-testid="stMainBlockContainer"],
+.stApp .block-container {
+    padding-top: 0px !important;
+    padding-bottom: 16px !important;
+}
+
+/* Position the main title closer to the top */
+.stApp h1 {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* Preserve mobile header spacing */
+@media (max-width: 640px) {
+    .stApp [data-testid="stMainBlockContainer"],
+    .stApp .block-container {
+        padding-top: 40px !important;
+    }
+}
