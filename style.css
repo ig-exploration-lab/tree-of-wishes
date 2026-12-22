@@ -681,3 +681,8 @@
         padding-top: 40px !important;
     }
 }
+/* Footer website link */
+[data-testid="stCaptionContainer"] a {
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+}
