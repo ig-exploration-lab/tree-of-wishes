@@ -177,5 +177,5 @@ st.markdown(
 )
 
 st.caption(
-    "Created by Isabelly Gomes · Exploration Lab"
+    "Designed & developed by Isabelly Gomes · Exploration Lab\n\nBuilt with Python & Streamlit · [isabellygomes.com](https://isabellygomes.com)"
 )
