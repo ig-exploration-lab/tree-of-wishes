@@ -1,3 +1,4 @@
+import math
 from io import BytesIO
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -68,7 +69,20 @@ def generate_card(wish, recipient="friend", sender="Isabelly Gomes"):
         )
 
     # Christmas star
-    center("★", 83, 68, GOLD_LIGHT)
+    # Draw a golden five-point star
+    cx = draw._image.width / 2
+    cy = 83
+
+    points = []
+    for i in range(10):
+        angle = math.radians(-90 + i * 36)
+        radius = 30 if i % 2 == 0 else 13
+        points.append((
+            cx + radius * math.cos(angle),
+            cy + radius * math.sin(angle)
+        ))
+
+    draw.polygon(points, fill=GOLD_LIGHT)
 
     # Heading
     center("A LITTLE WISH FOR 2027", 145, 28, GOLD)
